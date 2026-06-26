@@ -1,0 +1,42 @@
+{
+  "name": "helmet-csp",
+  "version": "4.0.0",
+  "description": "Content Security Policy middleware",
+  "author": "Evan Hahn <me@evanhahn.com> (https://evanhahn.com)",
+  "type": "module",
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    "import": "./dist/index.js",
+    "require": "./dist/index.cjs"
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsup",
+    "test": "vitest run"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/hunterxsirago1/helmet-csp.git"
+  },
+  "keywords": [
+    "express",
+    "security",
+    "content-security-policy",
+    "csp",
+    "xss"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "express": "^4.19.0",
+    "tsup": "^8.0.0",
+    "typescript": "^5.0.0",
+    "vitest": "^1.0.0"
+  }
+}
